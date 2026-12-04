@@ -2,13 +2,13 @@
 <!DOCTYPE html>
 
 
-<html lang="en" data-content_root="./" >
+<html lang="vi" data-content_root="./" >
 
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Milestone 1 — Data Crawling &#8212; IntroDS · Nhóm 2 — arXiv Crawling &amp; Hierarchical Parsing</title>
+    <title>Milestone 1 — Data Crawling &#8212; IntroDS · Nhóm 2 — Thu thập và phân tích dữ liệu arXiv</title>
   
   
   
@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
   
@@ -44,16 +44,17 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
-    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/documentation_options.js?v=dd9e4a14"></script>
     <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>
     <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
-    <script>let toggleHintShow = 'Click to show';</script>
-    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleHintShow = 'Nhấp để hiển thị';</script>
+    <script>let toggleHintHide = 'Nhấp để ẩn';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
     <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=c4f2f737"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script src="_static/design-tabs.js?v=f930bc37"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
@@ -63,11 +64,11 @@
     <script>DOCUMENTATION_OPTIONS.pagename = 'milestone1';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="genindex.html" />
-    <link rel="search" title="Search" href="search.html" />
+    <link rel="search" title="Tìm Kiếm" href="search.html" />
     <link rel="next" title="Milestone 2 — Hierarchical Parsing and Standardization" href="milestone2.html" />
     <link rel="prev" title="IntroDS — Nhóm 2" href="intro.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:language" content="vi"/>
   <meta name="docsearch:version" content="" />
   
     
@@ -129,9 +130,9 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Tìm Kiếm" aria-label="Tìm Kiếm" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
- <span class="search-button__default-text">Search</span>
+ <span class="search-button__default-text">Tìm Kiếm</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
@@ -144,9 +145,9 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Tìm Kiếm" aria-label="Tìm Kiếm" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
- <span class="search-button__default-text">Search</span>
+ <span class="search-button__default-text">Tìm Kiếm</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
@@ -193,14 +194,14 @@
   
   
   
-    <p class="title logo__title">IntroDS · Nhóm 2 — arXiv Crawling & Hierarchical Parsing</p>
+    <p class="title logo__title">IntroDS · Nhóm 2 — Thu thập và phân tích dữ liệu arXiv</p>
   
 </a></div>
         <div class="sidebar-primary-item">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Tìm Kiếm" aria-label="Tìm Kiếm" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
- <span class="search-button__default-text">Search</span>
+ <span class="search-button__default-text">Tìm Kiếm</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
@@ -216,7 +217,6 @@
         <ul class="current nav bd-sidenav">
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Milestone 1 — Data Crawling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="milestone2.html">Milestone 2 — Hierarchical Parsing and Standardization</a></li>
-<li class="toctree-l1"><a class="reference internal" href="run_on_colab.html">Milestone 1 — arXiv crawler on Colab</a></li>
 </ul>
 
     </div>
@@ -278,7 +278,7 @@
       
       <li><a href="https://github.com/VincesPowder/hcmus-project-arxiv" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
-   title="Source repository"
+   title="Kho nguồn"
    data-bs-placement="left" data-bs-toggle="tooltip"
 >
   
@@ -293,26 +293,9 @@
       
       
       
-      <li><a href="https://github.com/VincesPowder/hcmus-project-arxiv/edit/main/book/milestone1.md" target="_blank"
-   class="btn btn-sm btn-source-edit-button dropdown-item"
-   title="Suggest edit"
-   data-bs-placement="left" data-bs-toggle="tooltip"
->
-  
-
-<span class="btn__icon-container">
-  <i class="fas fa-pencil-alt"></i>
-  </span>
-<span class="btn__text-container">Suggest edit</span>
-</a>
-</li>
-      
-      
-      
-      
       <li><a href="https://github.com/VincesPowder/hcmus-project-arxiv/issues/new?title=Issue%20on%20page%20%2Fmilestone1.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
-   title="Open an issue"
+   title="Mở một vấn đề"
    data-bs-placement="left" data-bs-toggle="tooltip"
 >
   
@@ -333,7 +316,7 @@
 
 
 <div class="dropdown dropdown-download-buttons">
-  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Tải xuống trang này">
     <i class="fas fa-download"></i>
   </button>
   <ul class="dropdown-menu">
@@ -342,7 +325,7 @@
       
       <li><a href="_sources/milestone1.md" target="_blank"
    class="btn btn-sm btn-download-source-button dropdown-item"
-   title="Download source file"
+   title="Tải xuống tệp nguồn"
    data-bs-placement="left" data-bs-toggle="tooltip"
 >
   
@@ -360,7 +343,7 @@
       <li>
 <button onclick="window.print()"
   class="btn btn-sm btn-download-pdf-button dropdown-item"
-  title="Print to PDF"
+  title="In sang PDF"
   data-bs-placement="left" data-bs-toggle="tooltip"
 >
   
@@ -380,7 +363,7 @@
 
 <button onclick="toggleFullScreen()"
   class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
-  title="Fullscreen mode"
+  title="Chế độ toàn màn hình"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
   
@@ -400,7 +383,7 @@
 </button>
 
 
-<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Tìm Kiếm" aria-label="Tìm Kiếm" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
 <button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
@@ -422,15 +405,14 @@
         <div id="jb-print-toc">
             
             <div>
-                <h2> Contents </h2>
+                <h2> Nội dung </h2>
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ket-qua-chinh">Kết quả chính</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#output-tables">Output tables</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coverage-version">Coverage version</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hieu-nang">Hiệu năng</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#notebook">Notebook</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ket-qua-thu-thap-cua-bon-range">Kết quả thu thập của bốn range</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#quy-trinh-va-dau-ra">Quy trình và đầu ra</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ban-giao-bang-references-cho-prediction">Bàn giao bảng references cho prediction</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#chi-phi-crawl-va-chay-lai">Chi phí crawl và chạy lại</a></li>
 </ul>
             </nav>
         </div>
@@ -444,108 +426,117 @@
                   
   <section class="tex2jax_ignore mathjax_ignore" id="milestone-1-data-crawling">
 <h1>Milestone 1 — Data Crawling<a class="headerlink" href="#milestone-1-data-crawling" title="Link to this heading">#</a></h1>
-<p>Pipeline thu thập metadata, source <code class="docutils literal notranslate"><span class="pre">.tex</span></code>/<code class="docutils literal notranslate"><span class="pre">.bib</span></code> của <strong>mọi version</strong> và reference metadata của <strong>20.000 publication được phân công cho toàn nhóm</strong> (4 thành viên, mỗi thành viên 5.000 publication), đồng thời tôn trọng rate-limit của arXiv (3 s/request) và Semantic Scholar.</p>
-<section id="ket-qua-chinh">
-<h2>Kết quả chính<a class="headerlink" href="#ket-qua-chinh" title="Link to this heading">#</a></h2>
+<p>Crawler tìm metadata và mọi version của publication đã giao, tải source <code class="docutils literal notranslate"><span class="pre">.tex</span></code> và <code class="docutils literal notranslate"><span class="pre">.bib</span></code> khi có, rồi lấy metadata trích dẫn qua Semantic Scholar. Corpus theo version là đầu vào của <a class="reference internal" href="milestone2.html"><span class="std std-doc">Milestone 2</span></a>. Bảng <code class="docutils literal notranslate"><span class="pre">references</span></code> cung cấp ứng viên cho Milestone 3. <a class="reference external" href="https://github.com/VincesPowder/hcmus-project-arxiv/blob/096cdd8/src/crawler/group_ids.txt">Danh sách ID của nhóm</a>.</p>
+<section id="ket-qua-thu-thap-cua-bon-range">
+<h2>Kết quả thu thập của bốn range<a class="headerlink" href="#ket-qua-thu-thap-cua-bon-range" title="Link to this heading">#</a></h2>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
-<tr class="row-odd"><th class="head"><p>Metric</p></th>
-<th class="head"><p>Giá trị</p></th>
+<tr class="row-odd"><th class="head"><p>Chỉ số</p></th>
+<th class="head text-right"><p>Giá trị</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Publications được giao cho toàn nhóm</p></td>
-<td><p>20 000</p></td>
+<tr class="row-even"><td><p>Publication được giao / tìm thấy</p></td>
+<td class="text-right"><p>20.000 / 20.000</p></td>
 </tr>
-<tr class="row-odd"><td><p>Publications tìm thấy</p></td>
-<td><p>20 000</p></td>
+<tr class="row-odd"><td><p>Version đã kiểm kê</p></td>
+<td class="text-right"><p>29.085</p></td>
 </tr>
-<tr class="row-even"><td><p>Tổng version directories</p></td>
-<td><p>29 085</p></td>
+<tr class="row-even"><td><p>Version có TeX, <code class="docutils literal notranslate"><span class="pre">ok</span></code></p></td>
+<td class="text-right"><p>27.492 (94,52%)</p></td>
 </tr>
-<tr class="row-odd"><td><p>Version có <code class="docutils literal notranslate"><span class="pre">.tex</span></code> (status <code class="docutils literal notranslate"><span class="pre">ok</span></code>)</p></td>
-<td><p>27 492</p></td>
+<tr class="row-odd"><td><p>Version không có TeX, <code class="docutils literal notranslate"><span class="pre">no_tex</span></code></p></td>
+<td class="text-right"><p>1.593 (5,48%)</p></td>
 </tr>
-<tr class="row-even"><td><p>Version PDF-only / không có <code class="docutils literal notranslate"><span class="pre">.tex</span></code> (status <code class="docutils literal notranslate"><span class="pre">no_tex</span></code>)</p></td>
-<td><p>1 593</p></td>
+<tr class="row-even"><td><p>Tệp <code class="docutils literal notranslate"><span class="pre">.tex</span></code> / <code class="docutils literal notranslate"><span class="pre">.bib</span></code> đã tải</p></td>
+<td class="text-right"><p>105.841 / 22.313</p></td>
 </tr>
-<tr class="row-odd"><td><p>File <code class="docutils literal notranslate"><span class="pre">.tex</span></code> tải về</p></td>
-<td><p>105 841</p></td>
+<tr class="row-odd"><td><p>Dòng <code class="docutils literal notranslate"><span class="pre">references</span></code> có arXiv ID</p></td>
+<td class="text-right"><p>372.085</p></td>
 </tr>
-<tr class="row-even"><td><p>File <code class="docutils literal notranslate"><span class="pre">.bib</span></code> tải về</p></td>
-<td><p>22 313</p></td>
-</tr>
-<tr class="row-odd"><td><p>Số dòng bảng <code class="docutils literal notranslate"><span class="pre">references</span></code></p></td>
-<td><p>372 085</p></td>
-</tr>
-<tr class="row-even"><td><p>Tổng kích thước corpus</p></td>
-<td><p>~6,35 GB</p></td>
+<tr class="row-even"><td><p>Dung lượng corpus</p></td>
+<td class="text-right"><p>~6,35 GB</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>Các metric trên được tổng hợp từ bốn thư mục <code class="docutils literal notranslate"><span class="pre">work</span></code> tương ứng với bốn range của nhóm, không phải số liệu ngoại suy từ một range 5.000 publication.</p>
-</section>
-<section id="output-tables">
-<h2>Output tables<a class="headerlink" href="#output-tables" title="Link to this heading">#</a></h2>
-<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>corpus/2605-XXXXX/paper.json          # metadata + danh sách version
-corpus/2605-XXXXX/references.json     # reference từ Semantic Scholar
-corpus/2605-XXXXX/v1/...vN/           # .tex/.bib + metadata.json (mỗi version)
-work/tables/papers.parquet            # arxiv_id, title, authors, dates, venue
-work/tables/references.parquet        # arxiv_id, ref_arxiv_id, ref_title, ...
-</pre></div>
-</div>
-</section>
-<section id="coverage-version">
-<h2>Coverage version<a class="headerlink" href="#coverage-version" title="Link to this heading">#</a></h2>
-<a class="reference internal image-reference" href="_images/m1_versions.svg"><img alt="Milestone 1 version status" class="align-center" src="_images/m1_versions.svg" style="width: 560px;" />
+<p>Các số liệu là tổng hợp của bốn lượt crawl đã ghi trong báo cáo M1. <code class="docutils literal notranslate"><span class="pre">no_tex</span></code> vẫn có metadata version để parser kiểm kê. <a class="reference external" href="https://github.com/VincesPowder/hcmus-project-arxiv/blob/ca26e4433af27e601c5cc01398a6bb820a041609/book/milestone1.md">Số liệu M1 đã công bố</a>.</p>
+<a class="reference internal image-reference" href="_images/m1_versions.svg"><img alt="27.492 version có TeX và 1.593 version không có TeX" class="align-center" src="_images/m1_versions.svg" style="width: 620px;" />
 </a>
-<p>Trong 29 085 version của 20.000 publication, 94,5 % có source TeX (27 492/29 085) và 5,5 % là PDF-only (1 593/29 085). Version không có TeX <strong>được ghi lại với <code class="docutils literal notranslate"><span class="pre">status</span> <span class="pre">=</span> <span class="pre">no_tex</span></code></strong> thay vì bị bỏ qua im lặng — cơ chế này đảm bảo Milestone 2 biết chính xác version nào cần xử lý.</p>
 </section>
-<section id="hieu-nang">
-<h2>Hiệu năng<a class="headerlink" href="#hieu-nang" title="Link to this heading">#</a></h2>
-<p>Các số liệu dưới đây được tổng hợp từ bốn lượt chạy tương ứng với bốn range của nhóm. Wall time và discovery time là tổng thời gian nếu thực hiện bốn lượt chạy nối tiếp.</p>
+<section id="quy-trinh-va-dau-ra">
+<h2>Quy trình và đầu ra<a class="headerlink" href="#quy-trinh-va-dau-ra" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p><strong>Discovery.</strong> Đọc arXiv ID hoặc range và lưu metadata publication cùng danh sách version. ID trong bảng dùng dấu chấm, như <code class="docutils literal notranslate"><span class="pre">2606.00734</span></code>. Thư mục trong corpus dùng dấu gạch ngang, như <code class="docutils literal notranslate"><span class="pre">2606-00734</span></code>.</p></li>
+<li><p><strong>Tải source và reference metadata.</strong> Source tải từ arXiv theo từng version. Semantic Scholar cung cấp references theo publication, ưu tiên truy vấn theo batch và có thể chuyển sang truy vấn từng bài. Hai dịch vụ có bộ giới hạn tốc độ riêng. Cấu hình hiện tại đặt khoảng cách cơ sở của arXiv là 3 giây và tăng khoảng chờ khi bị throttling.</p></li>
+<li><p><strong>Dựng bảng và lưu trạng thái.</strong> <code class="docutils literal notranslate"><span class="pre">metadata.json</span></code> ghi trạng thái mỗi version. Lần chạy tiếp theo dùng lại các phần đã hoàn thành trong cùng <code class="docutils literal notranslate"><span class="pre">corpus</span></code> và <code class="docutils literal notranslate"><span class="pre">work</span></code>. Dùng <code class="docutils literal notranslate"><span class="pre">papers_log.csv</span></code>, <code class="docutils literal notranslate"><span class="pre">versions_log.csv</span></code> và <code class="docutils literal notranslate"><span class="pre">metrics.json</span></code> để đối chiếu coverage, lỗi và thời gian. <a class="reference external" href="https://github.com/VincesPowder/hcmus-project-arxiv/blob/096cdd8/src/crawler/main.py">Crawler</a>, <a class="reference external" href="https://github.com/VincesPowder/hcmus-project-arxiv/blob/096cdd8/src/crawler/config.py">Cấu hình</a>.</p></li>
+</ol>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
-<tr class="row-odd"><th class="head"><p>Metric</p></th>
-<th class="head"><p>Giá trị</p></th>
+<tr class="row-odd"><th class="head"><p>Đầu ra</p></th>
+<th class="head"><p>Nội dung</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Số lượt chạy</p></td>
-<td><p>4</p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">corpus/&lt;paper&gt;/paper.json</span></code></p></td>
+<td><p>Metadata bài và danh sách version</p></td>
 </tr>
-<tr class="row-odd"><td><p>Tổng wall time</p></td>
-<td><p>~73 153 s (~20 giờ 19 phút)</p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">corpus/&lt;paper&gt;/vN/metadata.json</span></code> và source</p></td>
+<td><p>Trạng thái version cùng các tệp TeX/BibTeX đã tải</p></td>
 </tr>
-<tr class="row-even"><td><p>Tổng discovery time</p></td>
-<td><p>~2 177 s (~36 phút 17 giây)</p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">corpus/&lt;paper&gt;/references.json</span></code></p></td>
+<td><p>Metadata reference thu được từ Semantic Scholar</p></td>
 </tr>
-<tr class="row-odd"><td><p>Tổng request arXiv</p></td>
-<td><p>15 789 (throttled: 79)</p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">work/tables/papers.parquet</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">arxiv_id</span></code>, <code class="docutils literal notranslate"><span class="pre">title</span></code>, <code class="docutils literal notranslate"><span class="pre">authors</span></code>, <code class="docutils literal notranslate"><span class="pre">submission_date</span></code>, <code class="docutils literal notranslate"><span class="pre">revised_dates</span></code>, <code class="docutils literal notranslate"><span class="pre">venue</span></code></p></td>
 </tr>
-<tr class="row-even"><td><p>Tổng request Semantic Scholar</p></td>
-<td><p>408 (throttled: 207)</p></td>
-</tr>
-<tr class="row-odd"><td><p>Tổng thời gian penalty/backoff</p></td>
-<td><p>arXiv: ~4 694 s; Semantic Scholar: ~6 730 s</p></td>
-</tr>
-<tr class="row-even"><td><p>Peak RAM lớn nhất</p></td>
-<td><p>~418 MB</p></td>
-</tr>
-<tr class="row-odd"><td><p>Average RAM có trọng số</p></td>
-<td><p>~187 MB</p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">work/tables/references.parquet</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">arxiv_id</span></code>, <code class="docutils literal notranslate"><span class="pre">ref_arxiv_id</span></code>, <code class="docutils literal notranslate"><span class="pre">ref_title</span></code>, <code class="docutils literal notranslate"><span class="pre">ref_authors</span></code>, <code class="docutils literal notranslate"><span class="pre">ref_submission_date</span></code>, <code class="docutils literal notranslate"><span class="pre">ref_s2_id</span></code></p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>Mỗi lượt crawler chạy tuần tự (<code class="docutils literal notranslate"><span class="pre">download_workers</span> <span class="pre">=</span> <span class="pre">1</span></code>) và resume được khi gián đoạn: version/reference đã tải xong được bỏ qua ở lần chạy lại.</p>
+<p><code class="docutils literal notranslate"><span class="pre">references.json</span></code> có thể giữ trích dẫn thiếu arXiv ID. Khi dựng bảng, crawler chỉ xuất reference có trường này. <code class="docutils literal notranslate"><span class="pre">ref_submission_date</span></code> lấy ngày công bố của Semantic Scholar hoặc năm nếu thiếu ngày. <a class="reference external" href="https://github.com/VincesPowder/hcmus-project-arxiv/blob/096cdd8/src/crawler/tables.py">Mã dựng bảng</a>.</p>
 </section>
-<section id="notebook">
-<h2>Notebook<a class="headerlink" href="#notebook" title="Link to this heading">#</a></h2>
-<div class="admonition seealso">
-<p class="admonition-title">See also</p>
-<p>Xem notebook <a class="reference internal" href="run_on_colab.html"><span class="std std-doc">run_on_colab.ipynb</span></a> để chạy lại pipeline crawl.</p>
+<section id="ban-giao-bang-references-cho-prediction">
+<h2>Bàn giao bảng references cho prediction<a class="headerlink" href="#ban-giao-bang-references-cho-prediction" title="Link to this heading">#</a></h2>
+<p>Notebook prediction dùng các tệp hoặc shard Parquet thuộc bảng <code class="docutils literal notranslate"><span class="pre">references</span></code> trong <code class="docutils literal notranslate"><span class="pre">&lt;range&gt;/work/tables/</span></code> của <strong>cả bốn range</strong>. Có đủ dữ liệu cho một owner vẫn chưa đủ để tạo features cho toàn bộ selection. <code class="docutils literal notranslate"><span class="pre">arxiv_id</span></code> là bài chứa trích dẫn và <code class="docutils literal notranslate"><span class="pre">ref_arxiv_id</span></code> là ứng viên được trích dẫn. Khi tạo pairs, matcher chuẩn hóa ID ứng viên, bỏ ID không hợp lệ và giữ một dòng cho mỗi ID ứng viên trong cùng publication. Bài thiếu ứng viên sẽ không tạo pairs. <a class="reference external" href="https://colab.research.google.com/github/VincesPowder/hcmus-project-arxiv/blob/Khoi/notebook/m3_predictions_colab.ipynb">Notebook prediction</a>, <a class="reference external" href="https://github.com/VincesPowder/hcmus-project-arxiv/blob/096cdd8/src/matcher/pairs.py">Mã tạo pairs</a>.</p>
+<p>Trong <code class="docutils literal notranslate"><span class="pre">candidates.csv</span></code> dùng khi chọn bài M3, 17.441/20.000 publication có <code class="docutils literal notranslate"><span class="pre">n_refs</span> <span class="pre">&gt;</span> <span class="pre">0</span></code>, còn 2.559 bài có <code class="docutils literal notranslate"><span class="pre">n_refs</span> <span class="pre">=</span> <span class="pre">0</span></code>. Tổng cột <code class="docutils literal notranslate"><span class="pre">n_refs</span></code> trong CSV là <strong>372.084</strong>. Bảng đầu chương dẫn số <strong>372.085</strong> từ báo cáo crawl. Việc đối soát chênh lệch một dòng cần các shard Parquet của đợt crawl. <a class="reference external" href="https://github.com/VincesPowder/hcmus-project-arxiv/blob/096cdd8/src/matcher/selection/candidates.csv">Danh sách ứng viên M3</a>.</p>
+</section>
+<section id="chi-phi-crawl-va-chay-lai">
+<h2>Chi phí crawl và chạy lại<a class="headerlink" href="#chi-phi-crawl-va-chay-lai" title="Link to this heading">#</a></h2>
+<p>Các số thời gian dưới đây là tổng của bốn lượt lịch sử. RAM đỉnh là giá trị lớn nhất của một lượt. <a class="reference external" href="https://github.com/VincesPowder/hcmus-project-arxiv/blob/ca26e4433af27e601c5cc01398a6bb820a041609/book/milestone1.md#hi%E1%BB%87u-n%C4%83ng">Báo cáo hiệu năng M1</a>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Chỉ số</p></th>
+<th class="head text-right"><p>Giá trị</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Tổng wall time</p></td>
+<td class="text-right"><p>~73.153 giây (~20 giờ 19 phút)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Tổng discovery time</p></td>
+<td class="text-right"><p>~2.177 giây (~36 phút 17 giây)</p></td>
+</tr>
+<tr class="row-even"><td><p>Request arXiv / bị throttling</p></td>
+<td class="text-right"><p>15.789 / 79</p></td>
+</tr>
+<tr class="row-odd"><td><p>Request Semantic Scholar / bị throttling</p></td>
+<td class="text-right"><p>408 / 207</p></td>
+</tr>
+<tr class="row-even"><td><p>RAM đỉnh lớn nhất / RAM trung bình có trọng số</p></td>
+<td class="text-right"><p>~418 MB / ~187 MB</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Chạy từ thư mục gốc repo. <code class="docutils literal notranslate"><span class="pre">--limit</span> <span class="pre">5</span></code> cho phép kiểm tra nhanh trong thư mục riêng. Notebook M1 hướng dẫn cấu hình, lấy <code class="docutils literal notranslate"><span class="pre">S2_API_KEY</span></code> từ Colab Secrets và sao lưu để tiếp tục sau khi ngắt phiên. <a class="reference external" href="https://colab.research.google.com/github/VincesPowder/hcmus-project-arxiv/blob/Khoi/notebook/milestone1.ipynb">Notebook M1 trên Colab</a>.</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements.txt
+python<span class="w"> </span>-m<span class="w"> </span>modules.main<span class="w"> </span>--ids-file<span class="w"> </span>modules/group_ids.txt<span class="w"> </span>--limit<span class="w"> </span><span class="m">5</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--corpus-dir<span class="w"> </span>test_corpus<span class="w"> </span>--work-dir<span class="w"> </span>test_work
+python<span class="w"> </span>-m<span class="w"> </span>modules.main<span class="w"> </span>--ids-file<span class="w"> </span>modules/group_ids.txt
+</pre></div>
 </div>
 </section>
 </section>
@@ -585,7 +576,7 @@ work/tables/references.parquet        # arxiv_id, ref_arxiv_id, ref_title, ...
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
-        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-subtitle">xem lại</p>
         <p class="prev-next-title">IntroDS — Nhóm 2</p>
       </div>
     </a>
@@ -593,7 +584,7 @@ work/tables/references.parquet        # arxiv_id, ref_arxiv_id, ref_title, ...
        href="milestone2.html"
        title="next page">
       <div class="prev-next-info">
-        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-subtitle">xem tiếp</p>
         <p class="prev-next-title">Milestone 2 — Hierarchical Parsing and Standardization</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
@@ -612,15 +603,14 @@ work/tables/references.parquet        # arxiv_id, ref_arxiv_id, ref_title, ...
   <div class="sidebar-secondary-item"><div
     id="pst-page-navigation-heading-2"
     class="page-toc tocsection onthispage">
-    <i class="fa-solid fa-list"></i> Contents
+    <i class="fa-solid fa-list"></i> Nội dung
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ket-qua-chinh">Kết quả chính</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#output-tables">Output tables</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coverage-version">Coverage version</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hieu-nang">Hiệu năng</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#notebook">Notebook</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ket-qua-thu-thap-cua-bon-range">Kết quả thu thập của bốn range</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#quy-trinh-va-dau-ra">Quy trình và đầu ra</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ban-giao-bang-references-cho-prediction">Bàn giao bảng references cho prediction</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#chi-phi-crawl-va-chay-lai">Chi phí crawl và chạy lại</a></li>
 </ul>
   </nav></div>
 
@@ -635,7 +625,7 @@ work/tables/references.parquet        # arxiv_id, ref_arxiv_id, ref_title, ...
   <div class="footer-item">
     
 <p class="component-author">
-By 2
+Bởi Dương Huỳnh Minh Khôi, Đỗ Thành Vinh, Tạ Mai Như Ngọc, Trương Quang Tạo
 </p>
 
   </div>
